@@ -23,3 +23,13 @@ a.active {
       <p>This is the intro section.</p>
     </section>
     
+
+**box-shadow **
+giving the shadow to the box
+box-shadow:x-axis,y-axis,blur,spread color*/
+.highlighted-plan {
+  background: green;
+  color: white;
+  box-shadow: 2px 2px 2px 2px grey;
+}
+
